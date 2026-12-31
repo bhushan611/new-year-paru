@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#210817">
+<title>For My Paru ❤️</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ background:radial-gradient(circle at top,#68163f,#210817 65%,#10030e);
+ color:#fff;font-family:Georgia,serif;text-align:center;
+ overflow-x:hidden;
+}
+section{
+ min-height:100vh;padding:45px 18px;
+ display:flex;flex-direction:column;
+ justify-content:center;align-items:center;
+}
+.hidden{display:none!important}
+h1{
+ color:#ffb5d4;font-size:clamp(34px,8vw,58px);
+ text-shadow:0 0 22px #ff318e;margin:16px;
+}
+h2{color:#ffadd0;margin:15px}
+p{font-size:18px;line-height:1.9;max-width:650px;margin:12px auto}
+button{
+ background:linear-gradient(45deg,#a30b59,#ff4b9c);
+ color:white;border:1px solid #ffc0dc;
+ border-radius:30px;padding:14px 24px;
+ font-size:16px;margin:15px 5px;cursor:pointer;
+ box-shadow:0 0 18px #ff3c91;
+}
+.card{
+ width:min(100%,650px);padding:25px;margin:14px 0;
+ background:#ffffff12;border:1px solid #ff9ac455;
+ border-radius:22px;box-shadow:0 0 20px #ff3b831b;
+}
+.rose{font-size:100px;animation:rose 2s infinite alternate}
+@keyframes rose{to{transform:scale(1.2) rotate(8deg)}}
+.glow{animation:glow 2s infinite alternate}
+@keyframes glow{to{text-shadow:0 0 35px #ff3d99}}
+.heart,.petal{
+ position:fixed;bottom:-30px;pointer-events:none;
+ animation:fly 7s linear forwards;z-index:5;
+}
+@keyframes fly{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+.gift{font-size:100px;cursor:pointer;animation:gift 1s infinite alternate}
+@keyframes gift{to{transform:scale(1.15) rotate(5deg)}}
+input{
+ padding:12px;border-radius:15px;border:1px solid pink;
+ background:#fff;color:#51102f;font-size:17px;width:80%;
+}
+footer{padding:25px;color:#ffb5d5}
+</style>
+</head>
+
+<body>
+
+<section id="welcome">
+<h1 class="glow">Happy New Year 2027 ❤️</h1>
+<h2>My Sweet Paru 🥹</h2>
+<p>माझ्या आयुष्यातील सर्वात सुंदर व्यक्तीसाठी...</p>
+<p>तुझ्यासाठी एक खूप सुंदर Surprise! 💝</p>
+<button onclick="show('rose')">Open Your Surprise ❤️</button>
+</section>
+
+<section id="rose" class="hidden">
+<h1>Only For You 🌹</h1>
+<div class="rose">🌹</div>
+<p>माझ्या आयुष्यातील सगळ्यात सुंदर फूल म्हणजे तू!</p>
+<button onclick="show('memories')">आपल्या आठवणी ❤️</button>
+</section>
+
+<section id="memories" class="hidden">
+<h1>Our Beautiful Memories 💞</h1>
+<div class="card"><h2>❤️ Office</h2><p>आपली पहिली भेट Office मध्ये झाली. माहीत नव्हतं की ही छोटीशी भेट इतकी सुंदर आठवण बनून राहील.</p></div>
+<div class="card"><h2>☕ Tea Point</h2><p>चहासोबतच्या आपल्या गप्पा आणि तुझ्यासोबत घालवलेला प्रत्येक क्षण माझ्यासाठी खास आहे.</p></div>
+<div class="card"><h2>🌳 Garden</h2><p>तुझ्यासोबत बसणं, बोलणं आणि मनातल्या गोष्टी सांगणं... सगळंच सुंदर होतं.</p></div>
+<div class="card"><h2>🥰 तुझ्या Room जवळ</h2><p>आपलं तिथे बसणं, बोलणं आणि एकमेकांसोबत वेळ घालवणं नेहमी आठवत राहील.</p></div>
+<div class="card"><h2>💗 आपलं प्रेम</h2><p>हसणं, रुसणं, भांडणं, मनवणं आणि पुन्हा एकमेकांना समजून घेणं... आपल्या नात्याची सुंदर गोष्ट!</p></div>
+<button onclick="show('reasons')">Next Surprise 💝</button>
+</section>
+
+<section id="reasons" class="hidden">
+<h1>10 Reasons I Love You ❤️</h1>
+<div class="card">
+<p>1. तुझं सुंदर हसू 😊</p>
+<p>2. तुझं माझ्याशी बोलणं 💗</p>
+<p>3. तुझा प्रेमळ स्वभाव 🌹</p>
+<p>4. तुझं रागावणं 😘</p>
+<p>5. तुझं मला समजून घेणं 🥹</p>
+<p>6. तुझ्यासोबतचा प्रत्येक क्षण 💞</p>
+<p>7. तुझं माझ्या आयुष्यात असणं ❤️</p>
+<p>8. तुझ्यासोबतच्या आठवणी ✨</p>
+<p>9. तुझं माझ्यावरचं प्रेम 💌</p>
+<p>10. कारण तू म्हणजे तू आहेस! ❤️</p>
+</div>
+<button onclick="show('letter')">Love Letter 💌</button>
+</section>
+
+<section id="letter" class="hidden">
+<h1>My Dear Paru 💌</h1>
+<div class="card">
+<p>प्रिय Paru ❤️</p>
+<p>Thank you माझ्या आयुष्यात आलीस आणि माझं आयुष्य इतकं सुंदर केलंस त्यासाठी!</p>
+<p>तुझ्यासोबत घालवलेला प्रत्येक क्षण माझ्यासाठी खूप खास आहे. आपलं हसणं, बोलणं, रुसणं, भांडणं आणि पुन्हा एकमेकांना मनवणं... या सगळ्यात मला तुझं प्रेम दिसतं.</p>
+<p>कधी माझ्याकडून चूक झाली तर मला समजून घे. मला तुझ्याशी भांडायचं नाही, मला तुझ्यासोबत प्रत्येक गोष्ट सुंदर बनवायची आहे.</p>
+<p>नवीन वर्षात आपलं प्रेम आणि आपलं नातं अजून सुंदर होऊ दे.</p>
+<h2>खूप खूप प्रेम माझ्या Paru वर! ❤️</h2>
+</div>
+<button onclick="show('promises')">माझी वचनं 🤞</button>
+</section>
+
+<section id="promises" class="hidden">
+<h1>My Promises To You 🤞</h1>
+<div class="card">
+<p>❤️ नेहमी तुझा आदर करेन.</p>
+<p>❤️ तुझं म्हणणं समजून घेण्याचा प्रयत्न करेन.</p>
+<p>❤️ तुझ्या चेहऱ्यावर हसू आणण्याचा प्रयत्न करेन.</p>
+<p>❤️ चुकलं तर मनापासून माफी मागेन.</p>
+<p>❤️ आपल्या नात्याला नेहमी जपेन.</p>
+</div>
+<button onclick="show('dreams')">Our Future Dreams ✨</button>
+</section>
+
+<section id="dreams" class="hidden">
+<h1>Our Future Dreams ✨</h1>
+<div class="card">
+<p>अजून खूप सुंदर आठवणी बनवायच्या आहेत...</p>
+<p>खूप हसायचं आहे 😊</p>
+<p>एकमेकांना समजून घ्यायचं आहे ❤️</p>
+<p>प्रत्येक छोट्या आनंदात सोबत राहायचं आहे 💞</p>
+<p>आपलं नातं असंच सुंदर ठेवायचं आहे! 🌹</p>
+</div>
+<button onclick="show('sorry')">एक छोटी गोष्ट सांगू? 🥺</button>
+</section>
+
+<section id="sorry" class="hidden">
+<h1>Sorry My Paru 🥺</h1>
+<div class="rose">🥹❤️</div>
+<div class="card">
+<p>कधी माझ्याकडून चूक झाली असेल तर मनापासून Sorry!</p>
+<p>तुला दुखवण्याचा माझा कधीच हेतू नसतो.</p>
+<p>तुझं हसू माझ्यासाठी खूप महत्त्वाचं आहे. ❤️</p>
+<p>रागावलीस तरी तुझ्यावरचं प्रेम कमी होणार नाही. 🌹</p>
+</div>
+<button onclick="show('gift')">तुझ्यासाठी Gift 🎁</button>
+</section>
+
+<section id="gift" class="hidden">
+<h1>A Gift For You 🎁</h1>
+<div class="gift" onclick="openGift()">🎁</div>
+<p>Gift उघडण्यासाठी क्लिक कर!</p>
+<div id="giftMessage" class="card hidden">
+<h2>Surprise My Paru! 💝</h2>
+<p>या जगातलं सगळ्यात सुंदर Gift म्हणजे तुझं माझ्या आयुष्यात असणं! ❤️</p>
+</div>
+<button onclick="show('secret')">Secret Message 💌</button>
+</section>
+
+<section id="secret" class="hidden">
+<h1>Secret For You 🤫</h1>
+<div class="card">
+<p>तुला एक गोष्ट सांगायची आहे...</p>
+<button onclick="document.getElementById('secretText').classList.remove('hidden')">Click To Know ❤️</button>
+<p id="secretText" class="hidden">तू माझ्या आयुष्यातली फक्त एक व्यक्ती नाहीस, तू माझ्या अनेक सुंदर आनंदाचं कारण आहेस! 🥹❤️</p>
+</div>
+<button onclick="show('love')">Love Meter 💕</button>
+</section>
+
+<section id="love" class="hidden">
+<h1>Love Meter 💗</h1>
+<div class="rose">❤️</div>
+<h1 id="meter">0%</h1>
+<button onclick="startMeter()">Check Our Love ❤️</button>
+<button onclick="show('quiz')">Next Surprise</button>
+</section>
+
+<section id="quiz" class="hidden">
+<h1>Love Quiz 💗</h1>
+<div class="card">
+<h2>आपल्या आठवणींमधला सगळ्यात सुंदर भाग कोणता?</h2>
+<button onclick="answer()">आपलं हसणं ❤️</button>
+<button onclick="answer()">आपल्या गप्पा 🥰</button>
+<button onclick="answer()">आपलं एकत्र असणं 💞</button>
+<p id="answerText"></p>
+</div>
+<button onclick="show('final')">Final Surprise 🎆</button>
+</section>
+
+<section id="final" class="hidden">
+<div class="rose">🌹</div>
+<h1 class="glow">I Love You Paru ❤️</h1>
+<h2>Happy New Year 2027 🎆</h2>
+<div class="card">
+<p>माझं काल सुंदर होतं कारण त्यात तुझ्या आठवणी होत्या.</p>
+<p>आज सुंदर आहे कारण तू आहेस.</p>
+<p>आणि उद्या सुंदर हवंय कारण मला तुझ्यासोबत राहायचं आहे.</p>
+<h1>Forever Us 💞</h1>
+<h2>तू आहेस म्हणून सगळं सुंदर आहे! ❤️</h2>
+</div>
+<button onclick="fireworks()">🎆 Celebrate Our Love</button>
+<button onclick="location.reload()">पुन्हा सुरुवातीपासून बघ ❤️</button>
+</section>
+
+<footer>Made With Endless Love ❤️<br>Only For My Paru 🌹</footer>
+
+<script>
+function show(id){
+ document.querySelectorAll('section').forEach(s=>s.classList.add('hidden'));
+ document.getElementById(id).classList.remove('hidden');
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function answer(){
+ document.getElementById('answerText').innerHTML=
+ "माझ्यासाठी तर तुझ्यासोबतचा प्रत्येक क्षण सुंदर आहे! ❤️🥹";
+}
+
+function openGift(){
+ document.getElementById('giftMessage').classList.remove('hidden');
+ fireworks();
+}
+
+let meterTimer;
+function startMeter(){
+ let value=0;
+ clearInterval(meterTimer);
+ meterTimer=setInterval(()=>{
+  value+=2;
+  document.getElementById('meter').innerText=value+'%';
+  if(value>=100)clearInterval(meterTimer);
+ },40);
+}
+
+function createHeart(){
+ const h=document.createElement('div');
+ h.className='heart';
+ h.innerHTML=['❤️','💗','💕','💖','🌸'][Math.floor(Math.random()*5)];
+ h.style.left=Math.random()*100+'vw';
+ h.style.fontSize=(16+Math.random()*22)+'px';
+ h.style.animationDuration=(5+Math.random()*5)+'s';
+ document.body.appendChild(h);
+ setTimeout(()=>h.remove(),10000);
+}
+setInterval(createHeart,650);
+
+function fireworks(){
+ for(let i=0;i<65;i++){
+  const p=document.createElement('div');
+  p.className='petal';
+  p.innerHTML=['🌹','💖','✨','🎉','❤️','🎆'][Math.floor(Math.random()*6)];
+  p.style.left=Math.random()*100+'vw';
+  p.style.fontSize='25px';
+  p.style.animationDuration=(2+Math.random()*3)+'s';
+  document.body.appendChild(p);
+  setTimeout(()=>p.remove(),6000);
+ }
+}
+</script>
+</body>
+</html>
